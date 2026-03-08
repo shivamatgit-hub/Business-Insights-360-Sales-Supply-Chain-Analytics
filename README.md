@@ -16,25 +16,25 @@ The dashboard enables leadership to monitor key metrics such as revenue growth, 
 ## Dashboard Preview
 
 ### Dashboard Overview
-![Dashboard Preview](images/Business_Insights_360_Dashboard_Preview.png)
+![Dashboard Preview](Business_Insights_360_Dashboard_Preview.png)
 
 ### Executive View
-![Executive View](images/Executive_View.png)
+![Executive View](Executive_View.png)
 
 ### Finance View
-![Finance View](images/Finance_View.png)
+![Finance View](Finance_View.png)
 
 ### Customer & Sales View
-![Customer Sales View](images/Customer_Sales_View.png)
+![Customer Sales View](Customer_Sales_View.png)
 
 ### Marketing View
-![Marketing View](images/Marketing_View.png)
+![Marketing View](Marketing_View.png)
 
 ### Supply Chain View
-![Supply Chain View](images/Supply_Chain_View.png)
+![Supply Chain View](Supply_Chain_View.png)
 
 ### Product View
-![Product View](images/Product_View.png)
+![Product View](Product_View.png)
 
 ---
 
